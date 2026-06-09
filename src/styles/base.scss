@@ -1,0 +1,50 @@
+@use "./layout.scss";
+@use "./element/custom.scss";
+@use "./dark.scss";
+@import "./tailwind.css";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+  overflow: hidden;
+  font-size: 16px;
+}
+
+body {
+  width: 100%;
+  height: 100vh;
+  overflow: auto;
+  color: var(--el-text-color-primary);
+  background:
+    linear-gradient(180deg, rgba(248, 250, 252, 0.95), rgba(241, 245, 249, 0.96)),
+    #f8fafc;
+  font-family:
+    Inter,
+    "PingFang SC",
+    "Microsoft YaHei",
+    Arial,
+    sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+.page-section {
+  width: 100%;
+}
+
+.muted-text {
+  color: var(--el-text-color-secondary);
+}

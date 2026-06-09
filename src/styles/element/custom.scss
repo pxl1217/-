@@ -1,0 +1,28 @@
+.el-menu {
+  border-bottom: none !important;
+  background-color: transparent !important;
+}
+
+.el-menu--horizontal > .el-menu-item {
+  height: 56px !important;
+  color: var(--el-text-color-primary) !important;
+}
+
+.el-menu--horizontal > .el-menu-item.is-active {
+  font-weight: 700;
+}
+
+.el-card {
+  border-radius: 8px !important;
+}
+
+.el-card .el-card__body {
+  padding: 0 !important;
+}
+
+@media (max-width: 640px) {
+  .el-menu--horizontal > .el-menu-item {
+    height: 52px !important;
+    padding: 0 10px !important;
+  }
+}
