@@ -91,6 +91,7 @@ const handleSelect = (path) => {
   justify-content: space-between;
   align-items: center;
   gap: 1rem;
+  background: rgba(255, 255, 255, 0.5);
 }
 
 .brand {

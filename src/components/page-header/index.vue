@@ -108,7 +108,7 @@ onBeforeUnmount(() => {
 }
 
 .hero-home {
-  height: 92vh;
+  height: 100vh;
 }
 
 .hero-article {

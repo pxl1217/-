@@ -1,13 +1,13 @@
-import HomeBanner from "@/assets/image/home-banner.jpg";
+import HomeBanner from "@/assets/image/bg3.png";
 import SceneryImage from "@/assets/image/b3.png";
 import FoodImage from "@/assets/image/b4.png";
 import DailyImage from "@/assets/image/bg6.jpg";
 import AvatarImage from "@/assets/image/dw.jpeg";
 
 export const profile = {
-  name: "M",
-  siteName: "M 的个人博客",
-  slogan: "风遇山止，船到岸停。",
+  name: "加勒比小海锤",
+  siteName: "加勒比小海锤的世界",
+  slogan: "我的小鱼你醒了",
   description: "记录前端学习、项目复盘、生活碎片和长期成长。",
   avatar: AvatarImage,
   cover: HomeBanner,
